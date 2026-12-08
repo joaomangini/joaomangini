@@ -1,3 +1,15 @@
+## Node.js Automation Developer | SNMP, Electron, APIs & IT Tools
+
+I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations.
+
+- IT Technician at a Regional Hospital since January 2024
+- IT Technician in the Brazilian Army from March 2015 to March 2023
+- Featured work: [CentralTI](https://joaomangini.github.io/centralti-vitrine/), a hospital IT inventory and live monitoring platform
+- Open source: [printer-snmp](https://www.npmjs.com/package/printer-snmp), a Node.js library published on npm for querying network printers via SNMP
+- Open to remote freelance projects involving automation, APIs, Electron, SNMP and internal IT tools
+- Based in Ponta Porã, Brazil · Basic English · Comfortable with asynchronous, written communication
+
+---
 <div align="center">
 
 <img src="https://github.com/joaomangini.png" width="120" height="120" style="border-radius: 50%; border: 2px solid #00FFFF;" alt="Foto de perfil de João Leonardo Mangini" />
@@ -122,4 +134,11 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
   <img src="https://komarev.com/ghpvc/?username=joaomangini&color=00FFFF&style=flat-square&label=%F0%9F%91%81+Visualiza%C3%A7%C3%B5es+do+perfil" alt="Contador de visualizações do perfil de João Leonardo Mangini"/>
   <br><br>
   <p>✨ Feito com 💙 e muito café por <strong>João Leonardo Mangini</strong> ✨</p>
+
+
+
+
+
+
 </div>
+
