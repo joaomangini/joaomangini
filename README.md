@@ -11,7 +11,7 @@ I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP
 - Featured work: [CentralTI](https://github.com/joaomangini/centralti) (open source), a hospital IT inventory and live monitoring platform · [showcase](https://joaomangini.github.io/centralti-vitrine/)
 - Open source: [printer-snmp](https://www.npmjs.com/package/printer-snmp), a Node.js library published on npm for querying network printers via SNMP
 - Open to remote freelance projects involving automation, APIs, Electron, SNMP and internal IT tools
-- Based in Ponta Porã, Brazil · Basic English · Comfortable with asynchronous, written communication
+- Based in Ponta Porã, Brazil (border withP araguay) · Portuguese native · Spanish advanced · Basic English · Comfortable with asynchronous, written communication
 
 ---
 <div align="center">
