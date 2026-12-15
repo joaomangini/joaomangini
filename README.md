@@ -1,4 +1,6 @@
-## Node.js Automation Developer | SNMP, Electron, APIs & IT Tools
+## Node.js Automation Developer | SNMP, nElectron, APIs & IT Tools
+
+[![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml)
 
 I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations.
 
