@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml)
 **CentralTI** is now open source — hospital IT inventory and live monitoring with automated tests and CI.
+Built and maintained with automated tests (128 tests) and continuous integration on every push.
 
 I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations.
 
