@@ -1,4 +1,4 @@
-## Node.js Automation Developer | SNMP, nElectron, APIs & IT Tools
+## Node.js Automation Developer | SNMP, Electron, APIs & IT Tools
 
 [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml)
 **CentralTI** is now open source — hospital IT inventory and live monitoring with automated tests and CI.
@@ -8,7 +8,7 @@ I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP
 
 - IT Technician at a Regional Hospital since January 2024
 - IT Technician in the Brazilian Army from March 2015 to March 2023
-- Featured work: [CentralTI](https://joaomangini.github.io/centralti-vitrine/), a hospital IT inventory and live monitoring platform
+- Featured work: [CentralTI](https://github.com/joaomangini/centralti) (open source), a hospital IT inventory and live monitoring platform · [showcase](https://joaomangini.github.io/centralti-vitrine/)
 - Open source: [printer-snmp](https://www.npmjs.com/package/printer-snmp), a Node.js library published on npm for querying network printers via SNMP
 - Open to remote freelance projects involving automation, APIs, Electron, SNMP and internal IT tools
 - Based in Ponta Porã, Brazil · Basic English · Comfortable with asynchronous, written communication
@@ -41,7 +41,7 @@ I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP
 Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experiência para a programação: crio **ferramentas de automação e monitoramento** que resolvem problemas reais do dia a dia. Também desenvolvo interfaces web, unindo a parte técnica de redes/back-end com um **toque de Front-End**.
 
 - 🔭 Foco em **automação, redes (SNMP/TCP-IP)** e **Node.js**; estudando **CCNA**
-- 📦 Projeto **open-source publicado no npm e GitHub** ([printer-snmp](https://www.npmjs.com/package/printer-snmp))
+- 📦 Projetos **open-source** no GitHub e no npm: [CentralTI](https://github.com/joaomangini/centralti) e [printer-snmp](https://www.npmjs.com/package/printer-snmp)
 - 🧩 Experiência prática em **infraestrutura de TI e automação hospitalar**
 - 🌱 Também desenvolvo **Front-End** (JavaScript/React) e integrações de APIs
 - 💬 Aberto a freelances, colaborações e novos desafios
@@ -51,23 +51,24 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 ## 💼 Experiência Profissional
 
 **🏥 Hospital Regional — Técnico de Informática** · *2024 – Atual*
-- Desenvolvi sistemas internos de **automação hospitalar**, otimizando o controle de estoque e reduzindo erros em ~40%.
+- Desenvolvi sistemas internos de **automação hospitalar**, otimizando o controle de estoque.
 - Responsável pela **infraestrutura e suporte de TI**, garantindo alta disponibilidade e segurança.
 - Criação de ferramentas web para melhorar fluxos de trabalho e relatórios internos.
 
 **💻 Exército Brasileiro — Técnico de TI** · *2015 – 2023*
 - Gerenciamento de **redes, servidores e suporte técnico** em ambiente de alta criticidade.
 - Manutenção de sistemas administrativos e automação de rotinas.
-- Garantia de **~99% de disponibilidade** nos serviços essenciais de TI.
+- Atuação na manutenção dos **serviços essenciais de TI**.
 
 ---
 
 ## 🎓 Certificações & Cursos
 
-- 📘 **JavaScript Avançado** — Curso em Vídeo (2025)
-- ⚛️ **React Completo** — Origamid *(em andamento)*
-- 🧩 **Lógica de Programação e Algoritmos** — Alura
-- 🌐 **Desenvolvimento Web Responsivo** — freeCodeCamp
+- 📘 **JavaScript** — EBAC *(out/2025)*
+- 🤖 **Inteligência Artificial** — EBAC *(out/2025)*
+- 🐍 **Python do zero ao PRO** — Mentorama *(2023)*
+- 🗄️ **SQL** — Mentorama *(2024)*
+- 🔌 **Cabeamento Estruturado (CERDLT)** — Exército Brasileiro *(2021)*
 
 ---
 
@@ -75,7 +76,7 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,react,python,nodejs&perline=6" alt="HTML, CSS, JavaScript, React, Python, Node.js" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,electron&perline=7" alt="HTML, CSS, JavaScript, React, Python, Node.js, Electron" />
     <br>
     <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,figma&perline=6" alt="MySQL, SQLite, Git, GitHub, VS Code, Figma" />
   </a>
@@ -87,9 +88,9 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 
 | Projeto | Descrição | Tecnologias |
 |----------|------------|-------------|
+| [**🏥 CentralTI — Inventário & Monitoramento Hospitalar**](https://github.com/joaomangini/centralti) · [vitrine](https://joaomangini.github.io/centralti-vitrine/) | **Open source.** Plataforma desktop que unifica inventário, **monitoramento ao vivo** (VNC + telemetria), impressoras **SNMP**, integração **WhatsApp** e relatórios em Excel. Com **128 testes automatizados** e **CI** a cada push. | [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)]() [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() |
 | [**📦 printer-snmp — biblioteca open-source (npm)**](https://www.npmjs.com/package/printer-snmp) | Biblioteca Node.js que lê **contador de páginas, número de série e nível de toner** de impressoras de rede via **SNMP** (Printer-MIB / RFC 3805). Com CLI, testes automatizados e tipos TypeScript. Instale com `npm install printer-snmp`. | [![npm](https://img.shields.io/npm/v/printer-snmp?logo=npm&label=npm)](https://www.npmjs.com/package/printer-snmp) [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() [![SNMP](https://img.shields.io/badge/SNMP-0A66C2)]() |
-| [**🏥 CentralTI — Inventário & Monitoramento Hospitalar**](https://joaomangini.github.io/centralti-vitrine/) | Plataforma desktop que unifica inventário, **monitoramento ao vivo** (VNC + telemetria), impressoras **SNMP**, integração **WhatsApp** e relatórios em Excel. | [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)]() [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() |
-| [**Inventário de TI – Controle de Toners**](https://github.com/joaomangini/Controle-de-Toner-2.0) | Sistema completo com CRUD, tema escuro e persistência local. | [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)]() [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)]() [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)]() |
+ [**Inventário de TI – Controle de Toners**](https://github.com/joaomangini/Controle-de-Toner-2.0) | Sistema completo com CRUD, tema escuro e persistência local. | [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)]() [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)]() [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)]() |
 | [**Portfólio Pessoal**](https://joaomangini.github.io/Portifolio/) | Meu portfólio profissional, com animações, modo escuro e geração de PDF. | [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)]() [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)]() [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)]() |
 
 ---
@@ -124,8 +125,8 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
   <a href="https://www.linkedin.com/in/joao-leonardo-948392207/">
     <img src="https://img.shields.io/badge/-João%20Leonardo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:JLmangini@hotmail.com">
-    <img src="https://img.shields.io/badge/-JLmangini%40hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/>
+  <a href="mailto:joao19041995@gmail.com">
+    <img src="https://img.shields.io/badge/-joao19041995%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
   </a>
   <a href="https://github.com/joaomangini">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
