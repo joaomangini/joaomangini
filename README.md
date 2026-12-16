@@ -4,7 +4,7 @@
 **CentralTI** is now open source — hospital IT inventory and live monitoring with automated tests and CI.
 Built and maintained with automated tests (128 tests) and continuous integration on every push.
 
-I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations.
+I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations. AI-assisted development with Claude Code.
 
 - IT Technician at a Regional Hospital since January 2024
 - IT Technician in the Brazilian Army from March 2015 to March 2023
@@ -44,6 +44,7 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 - 📦 Projetos **open-source** no GitHub e no npm: [CentralTI](https://github.com/joaomangini/centralti) e [printer-snmp](https://www.npmjs.com/package/printer-snmp)
 - 🧩 Experiência prática em **infraestrutura de TI e automação hospitalar**
 - 🌱 Também desenvolvo **Front-End** (JavaScript/React) e integrações de APIs
+- Desenvolvimento assistido por IA com Claude Code para revisão de código, testes automatizados e refatoração
 - 💬 Aberto a freelances, colaborações e novos desafios
 
 ---
@@ -147,3 +148,4 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 
 </div>
 
+ 
