@@ -1,10 +1,10 @@
 ## Node.js Automation Developer | SNMP, Electron, APIs & IT Tools
 
 [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml)
-**CentralTI** is now open source — hospital IT inventory and live monitoring with automated tests and CI. In use at the Regional Hospital monitoring 124 computers and 50 printers via SNMP, with 155 support tickets recorded and over 3.2 million printed pages tracked.
+**CentralTI** is now open source — hospital IT inventory and live monitoring with automated tests and CI. In use at the Regional Hospital monitoring 124 computers and 50 printers via SNMP, with 155 support tickets recorded and over 3.2 million printed pages tracked. It also has a reproducible Docker demo (Dockerfile + Docker Compose) with fictional data.
 Built and maintained with automated tests (128 tests) and continuous integration on every push.
 
-I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React and API integrations. AI-assisted development with Claude Code.
+I build automation and monitoring tools with Node.js, JavaScript, Electron, SNMP/TCP-IP, Python, React, Docker and API integrations. AI-assisted development with Claude Code.
 
 - IT Technician at a Regional Hospital since January 2024
 - IT Technician in the Brazilian Army from March 2015 to March 2023
@@ -79,7 +79,7 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,electron&perline=7" alt="HTML, CSS, JavaScript, React, Python, Node.js, Electron" />
     <br>
-    <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,figma&perline=6" alt="MySQL, SQLite, Git, GitHub, VS Code, Figma" />
+    <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode,figma,docker&perline=7" alt="MySQL, SQLite, Git, GitHub, VS Code, Figma, Docker" />
   </a>
 </p>
 
@@ -89,7 +89,7 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 
 | Projeto | Descrição | Tecnologias |
 |----------|------------|-------------|
-| [**🏥 CentralTI — Inventário & Monitoramento Hospitalar**](https://github.com/joaomangini/centralti) · [vitrine](https://joaomangini.github.io/centralti-vitrine/) | **Open source.** Plataforma desktop que unifica inventário, **monitoramento ao vivo** (VNC + telemetria), impressoras **SNMP**, integração **WhatsApp** e relatórios em Excel. Com **128 testes automatizados** e **CI** a cada push. Em uso no Hospital Regional monitorando 124 computadores e 50 impressoras via SNMP, com 155 chamados registrados e mais de 3,2 milhões de páginas impressas acompanhadas. | [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)]() [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() |
+| [**🏥 CentralTI — Inventário & Monitoramento Hospitalar**](https://github.com/joaomangini/centralti) · [vitrine](https://joaomangini.github.io/centralti-vitrine/) | **Open source.** Plataforma desktop que unifica inventário, **monitoramento ao vivo** (VNC + telemetria), impressoras **SNMP**, integração **WhatsApp** e relatórios em Excel. Com **128 testes automatizados** e **CI** a cada push. Em uso no Hospital Regional monitorando 124 computadores e 50 impressoras via SNMP, com 155 chamados registrados e mais de 3,2 milhões de páginas impressas acompanhadas. Tem demo reproduzível em Docker (Dockerfile + Docker Compose) com dados fictícios. | [![CI](https://github.com/joaomangini/centralti/actions/workflows/ci.yml/badge.svg)](https://github.com/joaomangini/centralti/actions/workflows/ci.yml) [![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)]() [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() |
 | [**📦 printer-snmp — biblioteca open-source (npm)**](https://www.npmjs.com/package/printer-snmp) | Biblioteca Node.js que lê **contador de páginas, número de série e nível de toner** de impressoras de rede via **SNMP** (Printer-MIB / RFC 3805). Com CLI, testes automatizados e tipos TypeScript. Instale com `npm install printer-snmp`. | [![npm](https://img.shields.io/npm/v/printer-snmp?logo=npm&label=npm)](https://www.npmjs.com/package/printer-snmp) [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)]() [![SNMP](https://img.shields.io/badge/SNMP-0A66C2)]() |
  [**Inventário de TI – Controle de Toners**](https://github.com/joaomangini/Controle-de-Toner-2.0) | Sistema completo com CRUD, tema escuro e persistência local. | [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)]() [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)]() [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)]() |
 | [**Portfólio Pessoal**](https://joaomangini.github.io/Portifolio/) | Meu portfólio profissional, com animações, modo escuro e geração de PDF. | [![HTML5](https://img.shields.io/badge/HTML5-orange?logo=html5&logoColor=white)]() [![CSS3](https://img.shields.io/badge/CSS3-blue?logo=css3&logoColor=white)]() [![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript&logoColor=black)]() |
@@ -148,4 +148,5 @@ Atuo há anos com **infraestrutura de TI, redes e suporte**, e levo essa experi�
 
 </div>
 
+ 
  
